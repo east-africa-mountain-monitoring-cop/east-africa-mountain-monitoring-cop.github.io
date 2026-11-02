@@ -23,8 +23,13 @@ permalink: /symposium/
 
 The symposium will highlight the long collaboration between Kenya and Switzerland under the WMO Global Atmosphere Watch (GAW) program. It will also establish an "East Africa Community of Practice on Mountain Monitoring (EAMM CoP)" to foster collaboration of organizations working on related topics in the East Africa area.
 
+### Date and location
+
+The symposium will be held in **Nayuki, Kenya** from **2-5 February 2027**. The venue will be announced soon.
+
+### Important dates
+
 <div class="callout">
-  <h3>Important dates</h3>
   <p>Deadline for abstract submission: 27 November, 2026</p>
   <p>Deadline for registration: 24 December, 2026</p>
 </div>
@@ -33,9 +38,9 @@ The symposium will highlight the long collaboration between Kenya and Switzerlan
 
 The symposium will place the initial EAMM CoP emphasis on the **Mount Kenya area**, **climate monitoring** and **atmospheric composition**, while leaving room for closely related mountain-observation topics, including water cycle, land-use, ecosystem research, etc.
 
-## Co-Sponsors
+## Co-Sponsors and collaborators
 
-We gratefully acknowledge the organizations supporting the GEOMountain Symposium. Their contributions help make the meeting possible and support collaboration, exchange and capacity development within the East Africa Community of Practice on Mountain Monitoring.
+We gratefully acknowledge the organizations supporting the GEOMountain Symposium either financially or in-kind. Their contributions help make the meeting possible and support collaboration, exchange and capacity development within the East Africa Community of Practice on Mountain Monitoring.
 
 {% if site.data.sponsors and site.data.sponsors.size > 0 %}
 <div class="logo-grid">

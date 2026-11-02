@@ -16,3 +16,15 @@
 - name: Kenya Meteorological Department
   logo: /assets/images/logos/kmd-logo.png
   url: https://meteo.go.ke/
+
+- name: Federal Office of Meteorology and Climatology (MeteoSwiss)
+  logo: /assets/images/logos/meteoswiss-logo.png
+  url: https://www.meteoswiss.admin.ch/home.html
+
+- name: Stockholm Environment Institute (SEI)
+  logo: /assets/images/logos/sei-logo.png
+  url: https://www.sei.org/
+
+- name: Kenya Meteorological Society
+  logo: /assets/images/logos/kms-logo.png
+  url: https://www.kms.or.ke/

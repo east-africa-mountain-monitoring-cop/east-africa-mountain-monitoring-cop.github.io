@@ -8,7 +8,7 @@ permalink: /symposium/
   <div class="container">
     <p class="eyebrow">Activity</p>
     <h1>GEOMountain Symposium</h1>
-    <p>A meeting space within the East Africa Community of Practice on Mountain Monitoring.</p>
+    <p>From observations to impact: unlocking the scientific, policy and investment value of Kenya's Global Atmosphere Watch (GAW) programme for Kenya and Eastern Africa!</p>
     <div class="button-row">
       <a class="button" href="{{ '/symposium/program/' | relative_url }}">Programme</a>
       <a class="button button--secondary" href="{{ '/symposium/registration/' | relative_url }}">Registration & Abstract submission</a>

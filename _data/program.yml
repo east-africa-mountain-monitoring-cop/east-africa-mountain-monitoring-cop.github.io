@@ -105,10 +105,10 @@
 
     - time: "10:30"
       end: "12:00"
-      title: "Presentations"
+      title: "Session 1: Atmospheric Composition, Mountain Meteorology and Climate"
       type: "plenary"
       speaker: ""
-      description: ""
+      description: "Background atmosphere, atmospheric processes, transport and climate variability"
 
     - time: "12:00"
       end: "13:30"
@@ -116,10 +116,10 @@
 
     - time: "13:30"
       end: "15:00"
-      title: "Presentations"
+      title: "Session 2: Emissions, Air Quality and Environmental Monitoring"
       type: "plenary"
       speaker: ""
-      description: ""
+      description: "Pollution sources, biomass burning, urban air quality and sensor networks"
 
     - time: "15:00"
       end: "15:30"
@@ -127,10 +127,10 @@
 
     - time: "15:30"
       end: "17:00"
-      title: "Presentations"
+      title: "Session 3: Mountain Hydrology, Ecosystems and Climate Resilience"
       type: "plenary"
       speaker: ""
-      description: ""
+      description: "Precipitation, water resources, land use, agriculture and forecasting"
 
     - time: "17:00"
       end: "17:30"
@@ -153,11 +153,11 @@
       location: "Mount Kenya National Park"
       description: "Leave from the hotel at 08:00 and return by 14:00. The excursion will include a short hike from Old Moses Camp to the GAW station (45'), a visit and explanations on site, and an opportunity to observe the local flora and fauna on the way. A light lunch will be served at the station"
 
-    - time: "14:00"
-      end: "15:00"
+    - time: "14:30"
+      end: "15:30"
       title: "Tea/Coffee Break and preparation for departure or continuation of Symposium"
 
-    - time: "15:00"
+    - time: "15:30"
       end: "20:30"
       title: "Symposium or Return to Nairobi and onward travel"
       type: "parallel"
@@ -165,18 +165,18 @@
         - name: "Symposium"
           title: "Excursion and Symposium"
           items:
-            - time: "15:00"
-              end: "16:30"
-              title: "Session"
+            - time: "15:30"
+              end: "17:00"
+              title: "Session 4: From Mountain Observations to Services, Policy and Collaboration"
               type: "plenary"
               speaker: ""
-              description: ""
-
-            - time: "16:30"
-              end: "17:00"
-              title: "Bio Break"
+              description: "Data quality, integrated monitoring, climate services, health and institutional cooperation"
 
             - time: "17:00"
+              end: "17:30"
+              title: "Bio Break"
+
+            - time: "17:30"
               end: "18:30"
               title: "Synthesis, Conclusions and Closure of Symposium"
               type: "plenary"

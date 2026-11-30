@@ -94,7 +94,7 @@
   items:
     - time: "08:30"
       end: "10:00"
-      title: "Opening"
+      title: "High Level Opening"
       type: "plenary"
       speaker: ""
       description: ""
@@ -195,7 +195,7 @@
               title: "Departure to Nairobi and onward travel"
               description: "Bus will leave from the hotel at 15:00 to Nairobi, with an expected arrival at 19:00. Participants can then proceed to the airport for their onward travel."
 
-- day: "Day 3 - Eastablishing a Community of Practice"
+- day: "Day 3 - Establishing a Community of Practice"
   date: "5 February 2027"
   items:
     - time: "08:00"

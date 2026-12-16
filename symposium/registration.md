@@ -7,7 +7,7 @@ permalink: /symposium/registration/
 <div class="page-header page-header--symposium">
   <div class="container">
     <p class="eyebrow">GEOMountain Symposium</p>
-    <h1>Registration & Abstract submission</h1>
+    <h1>Registration</h1>
   </div>
 </div>
 
@@ -26,7 +26,7 @@ permalink: /symposium/registration/
 
 <p>Thanks to all who have submitted abstracts and registered for the symposium so far: an exiting programme is beginning to take shape. Based on requests, we have extended the deadlines, so please consider submitting an abstract, and register for this important event.</p>
 
-- **Abstract submission extended to: December 9, 2026**
+- **Abstract submission has been closed - hold tight, the organizers are working on finalizing the program.**
 - **Registration extended to: January 3, 2027**
 
 {% if site.symposium_registration_url and site.symposium_registration_url != '' %}

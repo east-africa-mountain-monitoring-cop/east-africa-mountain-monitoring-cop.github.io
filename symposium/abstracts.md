@@ -20,7 +20,7 @@ A structured web form is recommended instead of document uploads. Suggested fiel
 <a class="button" href="{{ site.symposium_abstract_url }}">Submit an abstract</a>
 {% else %}
 <div class="empty-state">
-  <strong>Abstract submission is not open yet.</strong>
+  <strong>Abstract submission is closed.</strong>
   <p>When the form is ready, add its URL to <code>symposium_abstract_url</code> in <code>_config.yml</code>.</p>
 </div>
 {% endif %}

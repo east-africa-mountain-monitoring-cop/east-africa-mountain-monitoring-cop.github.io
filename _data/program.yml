@@ -117,6 +117,8 @@
         Background atmosphere, atmospheric processes, transport and climate variability<br><br>
         <strong><a href="/symposium/abstracts/45-steinbacher.pdf">Atmospheric Composition at Mount Kenya: Insights into Tropical Transport, Regional Emissions, and Long-Term Variability</a></strong><br>
         <em>Martin Steinbacher, L. Bernet, B. Brem, D. Njiru, M. Mutuku, P. Nying’uro, S. Henne, C. Zellweger, L. Emmenegger, J. Klausen</em><br><br>
+        <strong><a href="/symposium/abstracts/21-klausen.pdf">Local Meteorological and In-situ Aerosol Optical Measurements from Reference and Low-cost Sensors at Mount Kenya and Nairobi GAW Stations</a></strong><br>
+        <em>Jörg Klausen, Benjamin Brem, David Njiru, Mathew Mutuku, Syprose Nyandida, Francis Mutuku, Vincent Odongo, Martin Steinbacher</em><br><br>
         <strong><a href="/symposium/abstracts/33-oliewo.pdf">New Particle Formation at an Equatorial High Mountain Environment in Africa</a></strong><br>
         <em>C. A. Oliewo, Syprose Nyadida, David Njiru, A. Bigi</em><br><br>
         <strong><a href="/symposium/abstracts/23-alawad.pdf">Climatology and Long-Term Trends of Atmospheric Heatwaves over the Ethiopian and Eritrean Highlands and the Red Sea Hills (1950–2026)</a></strong><br>
@@ -132,13 +134,13 @@
 
     - time: "13:30"
       end: "15:00"
-      title: "Session 2: Low-cost Monitoring, Emissions, Air Quality and Health"
+      title: "Session 2: Stratospheric Ozone, Low-cost Monitoring, Emissions, Air Quality and Health"
       type: "plenary"
       speaker: ""
       description: |-
-        Low-cost sensor performance, wild fire emissions, extreme events, air quality, health<br><br>
-        <strong><a href="/symposium/abstracts/21-klausen.pdf">Local Meteorological and In-situ Aerosol Optical Measurements from Reference and Low-cost Sensors at Mount Kenya and Nairobi GAW Stations</a></strong><br>
-        <em>Jörg Klausen, Benjamin Brem, David Njiru, Mathew Mutuku, Syprose Nyandida, Francis Mutuku, Vincent Odongo, Martin Steinbacher</em><br><br>
+        More than 3 decades of stratosperic ozone monitoring in Nairobi, low-cost sensor performance, wild fire emissions, extreme events, air quality, health<br><br>
+        <strong>Stratospheric ozone — title to be announced [<a href="/symposium/abstracts/27-egli.pdf">Egli</a> <a href="/symposium/abstracts/10-mutuku.pdf">Mutuku</a>]</strong><br>
+        <em>L. Egli, F. Mutuku, ...</em><br><br>
         <strong><a href="/symposium/abstracts/29-mulitu.pdf">Ward-scale PM₂.₅ Exposure in Nakuru, Kenya: Evidence from a Multi-season Low-cost Sensor Network and an Operational Day-ahead Forecast</a></strong><br>
         <em>Morris Mulitu, Joshua Musau, Oscar Donde, Nick Rahier, Wilkister Moturi</em><br><br>
         <strong><a href="/symposium/abstracts/40-trevis.pdf">Assessing the Impact of PM₂.₅ and Black Carbon on Air Quality and Public Health in Nanyuki, Kenya</a></strong><br>
@@ -209,13 +211,11 @@
           items:
             - time: "15:30"
               end: "17:00"
-              title: "Session 4: Stratospheric Ozone, Climate Services, Early Warning and Policy"
+              title: "Session 4: Climate Services, Early Warning and Policy"
               type: "plenary"
               speaker: ""
               description: |-
-                Ozone observations, data quality, integrated monitoring, climate services, health and early warning<br><br>
-                <strong>Stratospheric ozone — title to be announced [<a href="/symposium/abstracts/27-egli.pdf">Egli</a> <a href="/symposium/abstracts/10-mutuku.pdf">Mutuku</a>]</strong><br>
-                <em>L. Egli, F. Mutuku, ...</em><br><br>
+                Integrated monitoring, climate services, health and early warning<br><br>
                 <strong><a href="/symposium/abstracts/44-abebe.pdf">Strengthening Long-Term Precipitation Observations in East African Mountains: A Gap-Filling Comparison for the Choke Mountain Watersheds</a></strong><br>
                 <em>Sintayehu A. Abebe, Kassahun B. Tadesse, Bewketu A. Mulu, Mulu S. Kerebiha, Bekalu W. Asres</em><br><br>
                 <strong><a href="/symposium/abstracts/05-kiyeng.pdf">Integrated Watershed Hydrological Monitoring for Water Security, Climate Resilience and Disaster Risk Reduction in Kenya</a></strong><br>
@@ -223,7 +223,9 @@
                 <strong><a href="/symposium/abstracts/07-sunguti.pdf">Heat-Related Mortality Attributable to Anthropogenic Climate Change in Kenya</a></strong><br>
                 <em>Elizabeth Majani Sunguti</em> — provisional title<br><br>
                 <strong><a href="/symposium/abstracts/39-masinde.pdf">From Mountain Observations to Last-Mile Action: A Co-Production Framework for Climate and Health Early Warnings in the Mount Kenya Region</a></strong><br>
-                <em>Richard Evrah Masinde</em>
+                <em>Richard Evrah Masinde</em><br><br>
+                <strong>Reserve</strong><br>
+                <em>To be announced</em>
 
             - time: "17:00"
               end: "17:30"

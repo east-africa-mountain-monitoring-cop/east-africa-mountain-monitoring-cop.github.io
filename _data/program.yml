@@ -1,4 +1,9 @@
 # Symposium programme data.
+# Selected abstracts: 18 December 2026.
+# Upload PDF abstracts into symposium/abstracts/ using the filenames in href links below.
+# Each linked presentation title is bold; author lists are italic.
+# Combined Egli/Mutuku title/abstract and the open Session 1 slot are pending.
+# Sunguti title is provisional (no title supplied in the original abstract).
 #
 # Normal full-width programme entry
 # ---------------------------------
@@ -108,7 +113,18 @@
       title: "Session 1: Atmospheric Composition, Mountain Meteorology and Climate"
       type: "plenary"
       speaker: ""
-      description: "Background atmosphere, atmospheric processes, transport and climate variability"
+      description: |-
+        Background atmosphere, atmospheric processes, transport and climate variability<br><br>
+        <strong><a href="/symposium/abstracts/45-steinbacher.pdf">Atmospheric Composition at Mount Kenya: Insights into Tropical Transport, Regional Emissions, and Long-Term Variability</a></strong><br>
+        <em>Martin Steinbacher, L. Bernet, B. Brem, D. Njiru, M. Mutuku, P. Nying’uro, S. Henne, C. Zellweger, L. Emmenegger, J. Klausen</em><br><br>
+        <strong><a href="/symposium/abstracts/33-oliewo.pdf">New Particle Formation at an Equatorial High Mountain Environment in Africa</a></strong><br>
+        <em>C. A. Oliewo, Syprose Nyadida, David Njiru, A. Bigi</em><br><br>
+        <strong><a href="/symposium/abstracts/23-alawad.pdf">Climatology and Long-Term Trends of Atmospheric Heatwaves over the Ethiopian and Eritrean Highlands and the Red Sea Hills (1950–2026)</a></strong><br>
+        <em>Kamal Aldien Alawad</em><br><br>
+        <strong><a href="/symposium/abstracts/36-awoleye.pdf">Atmospheric Moisture Transport and Rainfall Variability across Kenya’s Central Highlands</a></strong><br>
+        <em>Peace Awoleye, Ebiendele Precious</em><br><br>
+        <strong>Reserve</strong><br>
+        <em>To be announced</em>
 
     - time: "12:00"
       end: "13:30"
@@ -116,10 +132,23 @@
 
     - time: "13:30"
       end: "15:00"
-      title: "Session 2: Emissions, Air Quality and Environmental Monitoring"
+      title: "Session 2: Low-cost Monitoring, Emissions, Air Quality and Health"
       type: "plenary"
       speaker: ""
-      description: "Pollution sources, biomass burning, urban air quality and sensor networks"
+      description: |-
+        Low-cost sensor performance, wild fire emissions, extreme events, air quality, health<br><br>
+        <strong><a href="/symposium/abstracts/21-klausen.pdf">Local Meteorological and In-situ Aerosol Optical Measurements from Reference and Low-cost Sensors at Mount Kenya and Nairobi GAW Stations</a></strong><br>
+        <em>Jörg Klausen, Benjamin Brem, David Njiru, Mathew Mutuku, Syprose Nyandida, Francis Mutuku, Vincent Odongo, Martin Steinbacher</em>
+        <strong><a href="/symposium/abstracts/29-mulitu.pdf">Ward-scale PM₂.₅ Exposure in Nakuru, Kenya: Evidence from a Multi-season Low-cost Sensor Network and an Operational Day-ahead Forecast</a></strong><br>
+        <em>Morris Mulitu, Joshua Musau, Oscar Donde, Nick Rahier, Wilkister Moturi</em><br><br>
+        <strong><a href="/symposium/abstracts/40-trevis.pdf">Assessing the Impact of PM₂.₅ and Black Carbon on Air Quality and Public Health in Nanyuki, Kenya</a></strong><br>
+        <em>Romeo Trevis</em><br><br>
+        <strong><a href="/symposium/abstracts/04-mule.pdf">Seasonal Variability of PM₂.₅ and O₃ and Their Relationship with Meteorological Parameters in Nairobi, Kenya</a></strong><br>
+        <em>Dorcus Kalondu Mule</em><br><br>
+        <strong><a href="/symposium/abstracts/09-mutuku.pdf">Aerosol Monitoring at the Nairobi GAW Station (From Measuring Particles to Protecting Life)</a></strong><br>
+        <em>Francis Mutuku, Syprose Nyadida, Gideon Cheruyot, Stella Diakoulaki, Evangelina Diapouli, Manousos I. Manousakas, Gaëlle Uzu, Juanita Rausch, David Jaramillo, Benjamin Brem, Ivo Amstutz, Claudia Mohr, Kaspar R. Daellenbach, Jörg Klausen, Collins Shikanga</em><br><br>
+        <strong><a href="/symposium/abstracts/15-leshamta.pdf">15</a></strong><a href="/symposium/abstracts/16-leshamta.pdf">16</a></strong>Trends of Greenhouse Gas Emissions and the Relationship Between Climatic Extremes and Forest Fires in Kenya</a></strong><br>
+        <em>Getrude Tausi Leshamta</em><br><br>
 
     - time: "15:00"
       end: "15:30"
@@ -127,10 +156,23 @@
 
     - time: "15:30"
       end: "17:00"
-      title: "Session 3: Mountain Hydrology, Ecosystems and Climate Resilience"
+      title: "Session 3: Mountain Hydrology, Ecosystems and Carbon Cycling"
       type: "plenary"
       speaker: ""
-      description: "Precipitation, water resources, land use, agriculture and forecasting"
+      description: |-
+        Precipitation, water resources, soil erosion, ecosystems and carbon exchange<br><br>
+        <strong><a href="/symposium/abstracts/06-igenge.pdf">Spatiotemporal Characterization of Rainfall in the Uluguru Mountains, Tanzania: Climatic Insights from the Eastern Afromontane Biodiversity Hotspot</a></strong><br>
+        <em>Edwin M. Igenge, Kajenje Magessa Nkukurah</em><br><br>
+        <strong><a href="/symposium/abstracts/38-abugri.pdf">Spatial Assessment of Soil Erosion under Land-use and Land-cover Change in the Ajora-Woybo Watershed, Ethiopia</a></strong><br>
+        <em>Rebecca Abugri</em><br><br>
+        <strong><a href="/symposium/abstracts/41-niyonkuru.pdf">Simulation of Soil Loss and Sediment Yield from the Akanyaru Lower Catchment of Rwanda Using WEPP Model</a></strong><br>
+        <em>Rose Niyonkuru, T. Ave Maria, N. Valens, B. Eric Derrick, N. Jean Bosco, U. Garba Wali, S. Rukeratabaro, U. Judith, J. Abraham</em><br><br>
+        <strong><a href="/symposium/abstracts/30-assiel.pdf">From Rainfall Extremes to Flood-Producing Day Prediction: A Multi-Station Analysis Using Precipitation Indices and Machine Learning in the Sebeya Catchment, Rwanda</a></strong><br>
+        <em>Mugabe Assiel</em><br><br>
+        <strong><a href="/symposium/abstracts/28-odongo-merbold.pdf">Environmental Controls on Peak Carbon Uptake in East African Dryland Ecosystems</a></strong><br>
+        <em>Vincent Odongo, Sonja M. Leitner, Matti Räsänen, Julius Omondi, Juuso Tuure, Francesco Fava, Rodolfo Ceriani, Janne Heiskanen, Janne Rinne, Marcin Jackowicz-Korczynski, Martin J. Wooster, Thomas P. F. Dowling, Dan Elhanati, Matthias Mauder, Petri Pellikka, Timo Vesala, Lutz Merbold</em><br><br>
+        <strong><a href="/symposium/abstracts/22-omondi.pdf">Integrating Eddy-Covariance and Satellite Observations to Improve Ecosystem Monitoring across East African Drylands</a></strong><br>
+        <em>Julius Omondi</em>
 
     - time: "17:00"
       end: "17:30"
@@ -167,10 +209,21 @@
           items:
             - time: "15:30"
               end: "17:00"
-              title: "Session 4: From Mountain Observations to Services, Policy and Collaboration"
+              title: "Session 4: Stratospheric Ozone, Climate Services, Early Warning and Policy"
               type: "plenary"
               speaker: ""
-              description: "Data quality, integrated monitoring, climate services, health and institutional cooperation"
+              description: |-
+                Ozone observations, data quality, integrated monitoring, climate services, health and early warning<br><br>
+                <strong><a href="/symposium/abstracts/27-egli.pdf">Egli</a></strong><a href="/symposium/abstracts/10-mutuku.pdf">Mutuku</a></strong>Combined ozone presentation — title to be announced</strong><br>
+                <em>L. Egli, F. Mutuku, ...</em><br><br>
+                <strong><a href="/symposium/abstracts/44-abebe.pdf">Strengthening Long-Term Precipitation Observations in East African Mountains: A Gap-Filling Comparison for the Choke Mountain Watersheds</a></strong><br>
+                <em>Sintayehu A. Abebe, Kassahun B. Tadesse, Bewketu A. Mulu, Mulu S. Kerebiha, Bekalu W. Asres</em><br><br>
+                <strong><a href="/symposium/abstracts/05-kiyeng.pdf">Integrated Watershed Hydrological Monitoring for Water Security, Climate Resilience and Disaster Risk Reduction in Kenya</a></strong><br>
+                <em>Dennis Kipkemboi Kiyeng</em><br><br>
+                <strong><a href="/symposium/abstracts/07-sunguti.pdf">Heat-Related Mortality Attributable to Anthropogenic Climate Change in Kenya</a></strong><br>
+                <em>Elizabeth Majani Sunguti</em> — provisional title<br><br>
+                <strong><a href="/symposium/abstracts/39-masinde.pdf">From Mountain Observations to Last-Mile Action: A Co-Production Framework for Climate and Health Early Warnings in the Mount Kenya Region</a></strong><br>
+                <em>Richard Evrah Masinde</em>
 
             - time: "17:00"
               end: "17:30"

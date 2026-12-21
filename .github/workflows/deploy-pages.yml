@@ -55,6 +55,7 @@ jobs:
 
       - name: Generate full programme PDF from built page
         run: |
+          sudo chown -R "$(id -u):$(id -g)" _site
           python scripts/build_programme_pdf.py \
             _site/symposium/program/index.html \
             _site/symposium/programme.pdf \

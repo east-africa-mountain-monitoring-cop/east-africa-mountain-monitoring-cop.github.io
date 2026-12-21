@@ -2,7 +2,9 @@
 # Selected abstracts: 18 December 2026.
 # Upload PDF abstracts into symposium/abstracts/ using the filenames in href links below.
 # Each linked presentation title is bold; author lists are italic.
-# Combined Egli/Mutuku title/abstract and the open Session 1 slot are pending.
+# The combined presentation titles/authors and the Session 1 reserve are pending.
+# Set collapsible: true on any programme item to show its title and expand its details.
+# Set type: "optional" for an alternative travel notice.
 # Sunguti title is provisional (no title supplied in the original abstract).
 #
 # Normal full-width programme entry
@@ -89,10 +91,11 @@
       description: ""
     - time: "18:30"
       end: "20:00"
-      title: "Ice Breaker and Welcome Reception"
+      title: "Ice Breaker and Welcome Reception including Poster Session"
       type: "plenary"
       speaker: ""
-      description: ""
+      description: |-
+        Posters will be on display throughout the symposium<br><br>
 
 - day: "Day 1 - Symposium"
   date: "3 February 2027"
@@ -112,6 +115,7 @@
       end: "12:00"
       title: "Session 1: Atmospheric Composition, Mountain Meteorology and Climate"
       type: "plenary"
+      collapsible: true
       speaker: ""
       description: |-
         Background atmosphere, atmospheric processes, transport and climate variability<br><br>
@@ -126,7 +130,13 @@
         <strong><a href="/symposium/abstracts/36-awoleye.pdf">Atmospheric Moisture Transport and Rainfall Variability across Kenya’s Central Highlands</a></strong><br>
         <em>Peace Awoleye, Ebiendele Precious</em><br><br>
         <strong>Reserve</strong><br>
-        <em>To be announced</em>
+        <em>To be announced</em><br><br>
+
+        <strong>Posters</strong><br>
+        <em>Constance C. Okuku and N. Buckowiecki:</em> <strong><a href="/symposium/abstracts/32-okuku.pdf">Diurnal Variation of Black Carbon and Its Meteorological Drivers at the GAW Site Mt Kenya</a></strong><br>
+        <em>Collins M. Shikanga:</em> <strong><a href="/symposium/abstracts/03-shikanga.pdf">Assessment of Atmospheric Aerosol Variability and Its Influence on Cloud Properties and Radiative Effects over Kenya</a></strong><br>
+        <em>Abigael Ntinyari Gacece:</em> <strong><a href="/symposium/abstracts/12-gacece.pdf">Getting Better Weather Readings in Kenya's Mountains: Looking beyond the Coriolis Force</a></strong><br><br>
+
 
     - time: "12:00"
       end: "13:30"
@@ -136,9 +146,10 @@
       end: "15:00"
       title: "Session 2: Stratospheric Ozone, Low-cost Monitoring, Emissions, Air Quality and Health"
       type: "plenary"
+      collapsible: true
       speaker: ""
       description: |-
-        More than 3 decades of stratosperic ozone monitoring in Nairobi, low-cost sensor performance, wild fire emissions, extreme events, air quality, health<br><br>
+        More than 3 decades of stratospheric ozone monitoring in Nairobi, low-cost sensor performance, wild fire emissions, extreme events, air quality, health<br><br>
         <strong>Stratospheric ozone — title to be announced [<a href="/symposium/abstracts/27-egli.pdf">Egli</a> <a href="/symposium/abstracts/10-mutuku.pdf">Mutuku</a>]</strong><br>
         <em>L. Egli, F. Mutuku, ...</em><br><br>
         <strong><a href="/symposium/abstracts/29-mulitu.pdf">Ward-scale PM₂.₅ Exposure in Nakuru, Kenya: Evidence from a Multi-season Low-cost Sensor Network and an Operational Day-ahead Forecast</a></strong><br>
@@ -152,6 +163,10 @@
         <strong>Trends of Greenhouse Gas Emissions and the Relationship Between Climatic Extremes and Forest Fires in Kenya [<a href="/symposium/abstracts/15-leshamta.pdf">15</a> <a href="/symposium/abstracts/16-leshamta.pdf">16</a>]</strong><br>
         <em>Getrude Tausi Leshamta</em><br><br>
 
+        <strong>Posters</strong><br>
+        <em>Kelvin Kipkorir Kishara:</em> <strong><a href="/symposium/abstracts/24-kishara.pdf">Gendered Geographies of Clean Cooking Energy Adoption in Peri-Urban Kenya</a></strong><br>
+        <em>Kevin Otieno Okumu:</em> <strong><a href="/symposium/abstracts/25-okumu.pdf">Effects of Temperature-Humidity Variation and Drug Adherence for Pneumonia Epidemic in Different Age Groups in Kenya</a></strong><br><br>
+
     - time: "15:00"
       end: "15:30"
       title: "Tea/Coffee Break"
@@ -160,6 +175,7 @@
       end: "17:00"
       title: "Session 3: Mountain Hydrology, Ecosystems and Carbon Cycling"
       type: "plenary"
+      collapsible: true
       speaker: ""
       description: |-
         Precipitation, water resources, soil erosion, ecosystems and carbon exchange<br><br>
@@ -174,7 +190,10 @@
         <strong><a href="/symposium/abstracts/28-odongo-merbold.pdf">Environmental Controls on Peak Carbon Uptake in East African Dryland Ecosystems</a></strong><br>
         <em>Vincent Odongo, Sonja M. Leitner, Matti Räsänen, Julius Omondi, Juuso Tuure, Francesco Fava, Rodolfo Ceriani, Janne Heiskanen, Janne Rinne, Marcin Jackowicz-Korczynski, Martin J. Wooster, Thomas P. F. Dowling, Dan Elhanati, Matthias Mauder, Petri Pellikka, Timo Vesala, Lutz Merbold</em><br><br>
         <strong><a href="/symposium/abstracts/22-omondi.pdf">Integrating Eddy-Covariance and Satellite Observations to Improve Ecosystem Monitoring across East African Drylands</a></strong><br>
-        <em>Julius Omondi</em>
+        <em>Julius Omondi</em><br><br>
+
+        <strong>Posters</strong><br>
+        <em>Samwel Mokua Ombati:</em> <strong><a href="/symposium/abstracts/43-ombati.pdf">Urban Land Use in Developing Cities: A Case Study of Rumuruti Town, Kenya</a></strong><br><br>
 
     - time: "17:00"
       end: "17:30"
@@ -201,68 +220,75 @@
       end: "15:30"
       title: "Tea/Coffee Break and preparation for departure or continuation of Symposium"
 
+    - time: "15:00"
+      end: "19:00"
+      title: "Optional departure to Nairobi"
+      type: "optional"
+      description: "Bus will leave from the hotel at 15:00 to Nairobi, with an expected arrival at 19:00. Participants can then proceed to the airport for their onward travel."
+
     - time: "15:30"
+      end: "17:00"
+      title: "Session 4: Climate Services, Early Warning and Policy"
+      type: "plenary"
+      collapsible: true
+      speaker: ""
+      description: |-
+        Integrated monitoring, climate services, health and early warning<br><br>
+        <strong><a href="/symposium/abstracts/44-abebe.pdf">Strengthening Long-Term Precipitation Observations in East African Mountains: A Gap-Filling Comparison for the Choke Mountain Watersheds</a></strong><br>
+        <em>Sintayehu A. Abebe, Kassahun B. Tadesse, Bewketu A. Mulu, Mulu S. Kerebiha, Bekalu W. Asres</em><br><br>
+        <strong><a href="/symposium/abstracts/05-kiyeng.pdf">Integrated Watershed Hydrological Monitoring for Water Security, Climate Resilience and Disaster Risk Reduction in Kenya</a></strong><br>
+        <em>Dennis Kipkemboi Kiyeng</em><br><br>
+        <strong><a href="/symposium/abstracts/07-sunguti.pdf">Heat-Related Mortality Attributable to Anthropogenic Climate Change in Kenya — provisional title</a></strong><br>
+        <em>Elizabeth Majani Sunguti</em><br><br>
+        <strong><a href="/symposium/abstracts/39-masinde.pdf">From Mountain Observations to Last-Mile Action: A Co-Production Framework for Climate and Health Early Warnings in the Mount Kenya Region</a></strong><br>
+        <em>Richard Evrah Masinde</em><br><br>
+        <strong><a href="/symposium/abstracts/46-rwigi.pdf">The Role of Mountain Environments in Water Security Under a Changing Climate: Connecting Forecasts, Risk, and Preparedness</a></strong><br>
+        <em>Stephen Rwigi</em><br><br>
+        <strong>Improving Numerical Weather Prediction in East Africa: The Role of Observations, Data Assimilation and Machine Learning - title to be confirmed [
+        <a href="/symposium/abstracts/37-okoth.pdf">Okoth</a> 
+        <a href="/symposium/abstracts/20-imbukwa.pdf">Imbukwa</a> 
+        <a href="/symposium/abstracts/31-nganga.pdf">Ng’ang’a</a> 
+        <a href="/symposium/abstracts/34-orwa.pdf">Orwa</a>]</strong><br>
+        <em>Phinous Okoth, (co-authors to be listed)</em><br><br>
+
+        <strong>Posters</strong><br>
+        <em>A. N. Gachahi and L. W. Gachahi:</em> <strong><a href="/symposium/abstracts/13-gachahi.pdf">A Feasible Tri-Band Dual-Polarized Weather Radar Tile for Rapid Local Storm Monitoring in Mountainous Areas; Application of Single-Layer Capacitor Antenna Technology</a></strong><br>
+        <em>Emmanuel Kipchirchir Kutto:</em> <strong><a href="/symposium/abstracts/08-kutto.pdf">Flying Blind Near Mount Kenya: The Observation Gap Behind Every Aviation Briefing</a></strong><br>
+        <em>Samuel Lipapu Nindo:</em> <strong><a href="/symposium/abstracts/42-nindo.pdf">Integrating ENSO–IOD Coupling in Seasonal Forecasting Models to Develop County-Specific Rainfall Risk Profiles for Kenya</a></strong><br>
+        <em>Anet Wesonga:</em> <strong><a href="/symposium/abstracts/01-wesonga.pdf">Examining Perception of Kenyans on Digital Space Regarding Early Warning Systems by KMD and News Stories from Mainstream Media</a></strong><br>
+        <em>Gaspard Rwanyiziri:</em> <strong><a href="/symposium/abstracts/14-rwanyiziri.pdf">Climate-Induced Disasters and Population Displacement in Rwanda: A Policy Review</a></strong><br>
+        <em>Paul Cheroben Towett:</em> <strong><a href="/symposium/abstracts/35-towett.pdf">Bridging the Knowledge-to-Action Gap: Youth-Led Climate Education as a Catalyst for Community Resilience in Kenya</a></strong><br>
+
+
+    - time: "17:00"
+      end: "17:30"
+      title: "Bio Break"
+
+    - time: "17:30"
+      end: "18:30"
+      title: "Synthesis, Conclusions and Closure of Symposium"
+      type: "plenary"
+      speaker: ""
+      description: ""
+
+    - time: "19:00"
       end: "20:30"
-      title: "Symposium or Return to Nairobi and onward travel"
-      type: "parallel"
-      tracks:
-        - name: "Symposium"
-          title: "Excursion and Symposium"
-          items:
-            - time: "15:30"
-              end: "17:00"
-              title: "Session 4: Climate Services, Early Warning and Policy"
-              type: "plenary"
-              speaker: ""
-              description: |-
-                Integrated monitoring, climate services, health and early warning<br><br>
-                <strong><a href="/symposium/abstracts/44-abebe.pdf">Strengthening Long-Term Precipitation Observations in East African Mountains: A Gap-Filling Comparison for the Choke Mountain Watersheds</a></strong><br>
-                <em>Sintayehu A. Abebe, Kassahun B. Tadesse, Bewketu A. Mulu, Mulu S. Kerebiha, Bekalu W. Asres</em><br><br>
-                <strong><a href="/symposium/abstracts/05-kiyeng.pdf">Integrated Watershed Hydrological Monitoring for Water Security, Climate Resilience and Disaster Risk Reduction in Kenya</a></strong><br>
-                <em>Dennis Kipkemboi Kiyeng</em><br><br>
-                <strong><a href="/symposium/abstracts/07-sunguti.pdf">Heat-Related Mortality Attributable to Anthropogenic Climate Change in Kenya — provisional title</a></strong><br>
-                <em>Elizabeth Majani Sunguti</em><br><br>
-                <strong><a href="/symposium/abstracts/39-masinde.pdf">From Mountain Observations to Last-Mile Action: A Co-Production Framework for Climate and Health Early Warnings in the Mount Kenya Region</a></strong><br>
-                <em>Richard Evrah Masinde</em><br><br>
-                <strong><a href="/symposium/abstracts/46-rwigi.pdf">The Role of Mountain Environments in Water Security Under a Changing Climate: Connecting Forecasts, Risk, and Preparedness</a></strong><br>
-                <em>Stephen Rwigi</em><br><br>
-                <strong>Improving Numerical Weather Prediction in East Africa: The Role of Observations, Data Assimilation and Machine Learning - title to be confirmed [
-                <a href="/symposium/abstracts/37-okoth.pdf">Okoth</a> 
-                <a href="/symposium/abstracts/20-imbukwa.pdf">Imbukwa</a> 
-                <a href="/symposium/abstracts/31-nganga.pdf">Ng'gang'a</a> 
-                <a href="/symposium/abstracts/34-orwa.pdf">Orwa</a>]</strong><br>
-                <em>Phinous Okoth, (co-authors to be listed)</em><br><br>
-
-            - time: "17:00"
-              end: "17:30"
-              title: "Bio Break"
-
-            - time: "17:30"
-              end: "18:30"
-              title: "Synthesis, Conclusions and Closure of Symposium"
-              type: "plenary"
-              speaker: ""
-              description: ""
-
-            - time: "19:00"
-              end: "20:30"
-              title: "Dinner"
-
-        - name: "Return to Nairobi"
-          title: "Excursion and departure"
-          items:
-            - time: "15:00"
-              end: "19:00"
-              title: "Departure to Nairobi and onward travel"
-              description: "Bus will leave from the hotel at 15:00 to Nairobi, with an expected arrival at 19:00. Participants can then proceed to the airport for their onward travel."
+      title: "Dinner"
 
 - day: "Day 3 - Establishing a Community of Practice"
   date: "5 February 2027"
   items:
     - time: "08:00"
-      end: "10:00"
+      end: "09:00"
       title: "Community of Practice: Scope and Objectives"
-      type: "plenary / topcial workshops"
+      type: "plenary / topical workshops"
+      speaker: ""
+      description: ""
+
+    - time: "09:00"
+      end: "10:00"
+      title: "Community of Practice: Working Groups and Initial Activities"
+      type: "plenary / topical workshops"
       speaker: ""
       description: ""
 
@@ -273,7 +299,7 @@
     - time: "10:30"
       end: "12:00"
       title: "Community of Practice: Working Groups and Initial Activities"
-      type: "plenary / topcial workshops"
+      type: "plenary / topical workshops"
       speaker: ""
       description: ""
 

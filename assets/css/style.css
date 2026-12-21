@@ -456,3 +456,65 @@ code {
   .footer-grid { flex-direction: column; }
   .footer-links { text-align: left; }
 }
+
+
+/* Programme PDF, expandable scientific sessions and alternative travel. */
+.program-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem 1.25rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.program-pdf-link { font-weight: 700; }
+.program-updated { color: var(--muted); font-size: .9rem; }
+.program-session { min-width: 0; }
+.program-session > summary {
+  display: flex;
+  gap: .85rem;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+  cursor: pointer;
+  border-radius: .45rem;
+  padding: .75rem .9rem;
+  background: var(--soft);
+  border: 1px solid var(--line);
+}
+.program-session > summary::-webkit-details-marker { display: none; }
+.program-session > summary::after {
+  content: "";
+  width: .6rem;
+  height: .6rem;
+  flex: 0 0 .6rem;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(45deg);
+  margin: 0 .2rem .3rem 0;
+}
+.program-session[open] > summary::after {
+  transform: rotate(225deg);
+  margin: .3rem .2rem 0 0;
+}
+.program-session > summary:hover { border-color: var(--accent); }
+.program-session > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.program-session__title { font-size: 1.15rem; font-weight: 700; line-height: 1.4; }
+.program-session__body { padding: .25rem .15rem 0; overflow-wrap: anywhere; }
+.program-item--optional {
+  margin: .65rem 0;
+  padding: .9rem 1.1rem;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--soft);
+}
+.program-item--optional h3 { color: var(--accent-dark); }
+.program-item--optional p { margin: .35rem 0 0; }
+@media (max-width: 600px) {
+  .program-toolbar { align-items: flex-start; }
+  .program-day__heading { flex-wrap: wrap; }
+  .program-session > summary { padding: .65rem .75rem; }
+}

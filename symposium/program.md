@@ -13,6 +13,12 @@ permalink: /symposium/program/
 
 <div class="container section">
 {% if site.data.program and site.data.program.size > 0 %}
+  <div class="program-toolbar">
+    <a class="program-pdf-link" href="{{ '/symposium/programme.pdf' | relative_url }}">Download complete programme (PDF)</a>
+    {% if site.data.programme_meta.last_updated %}
+      <span class="program-updated">Last updated: <time datetime="{{ site.data.programme_meta.last_updated }}">{{ site.data.programme_meta.last_updated }}</time></span>
+    {% endif %}
+  </div>
   {% for day in site.data.program %}
     <section class="program-day">
       <div class="program-day__heading">
@@ -70,7 +76,13 @@ permalink: /symposium/program/
                             </div>
 
                             <div class="parallel-track__content">
-                              <h4>{{ track_item.title }}</h4>
+                              {% if track_item.collapsible %}
+                                <details class="program-session">
+                                  <summary><span class="program-session__title">{{ track_item.title }}</span></summary>
+                                  <div class="program-session__body">
+                              {% else %}
+                                <h4>{{ track_item.title }}</h4>
+                              {% endif %}
 
                               {% if track_item.speaker and track_item.speaker != '' %}
                                 <p class="meta">{{ track_item.speaker }}</p>
@@ -82,6 +94,10 @@ permalink: /symposium/program/
 
                               {% if track_item.description and track_item.description != '' %}
                                 <p>{{ track_item.description }}</p>
+                              {% endif %}
+                              {% if track_item.collapsible %}
+                                  </div>
+                                </details>
                               {% endif %}
                             </div>
                           </article>
@@ -95,18 +111,29 @@ permalink: /symposium/program/
           </article>
 
         {% else %}
-          <article class="program-item">
+          <article class="program-item{% if item.type == 'optional' %} program-item--optional{% endif %}">
             <div class="program-time">
               <strong>{{ item.time }}</strong>
               {% if item.end %}<span>– {{ item.end }}</span>{% endif %}
             </div>
 
-            <div>
-              <h3>{{ item.title }}</h3>
-              {% if item.speaker and item.speaker != '' %}<p class="meta">{{ item.speaker }}</p>{% endif %}
-              {% if item.location and item.location != '' %}<p class="meta">{{ item.location }}</p>{% endif %}
-              {% if item.description and item.description != '' %}<p>{{ item.description }}</p>{% endif %}
-            </div>
+            {% if item.collapsible %}
+              <details class="program-session">
+                <summary><span class="program-session__title">{{ item.title }}</span></summary>
+                <div class="program-session__body">
+                  {% if item.speaker and item.speaker != '' %}<p class="meta">{{ item.speaker }}</p>{% endif %}
+                  {% if item.location and item.location != '' %}<p class="meta">{{ item.location }}</p>{% endif %}
+                  {% if item.description and item.description != '' %}<p>{{ item.description }}</p>{% endif %}
+                </div>
+              </details>
+            {% else %}
+              <div>
+                <h3>{{ item.title }}</h3>
+                {% if item.speaker and item.speaker != '' %}<p class="meta">{{ item.speaker }}</p>{% endif %}
+                {% if item.location and item.location != '' %}<p class="meta">{{ item.location }}</p>{% endif %}
+                {% if item.description and item.description != '' %}<p>{{ item.description }}</p>{% endif %}
+              </div>
+            {% endif %}
           </article>
         {% endif %}
 
@@ -121,3 +148,4 @@ permalink: /symposium/program/
   </div>
 {% endif %}
 </div>
+

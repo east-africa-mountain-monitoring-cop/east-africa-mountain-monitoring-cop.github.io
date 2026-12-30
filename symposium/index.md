@@ -25,13 +25,13 @@ The symposium will highlight the long collaboration between Kenya and Switzerlan
 
 ### Date and location
 
-The symposium will be held in **Nayuki, Kenya** from **2-5 February 2027**. The venue will be announced soon.
+The symposium will be held at **Sportsman's Arms Hotel** in **Nayuki, Kenya** from **2-5 February 2027**.
 
 ### Important dates
 
 <div class="callout">
-  <p>Deadline for abstract submission: 27 November, 2026</p>
-  <p>Deadline for registration: 24 December, 2026</p>
+  <p>Deadline for abstract submission: closed, notifications are being sent out.</p>
+  <p>Deadline for registration: 6 January, 2027</p>
 </div>
 
 ## Themes
